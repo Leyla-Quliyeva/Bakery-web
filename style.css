@@ -1,0 +1,354 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-top: 35px;
+  font-family: "Jost", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+}
+.flex li a {
+  color: rgb(88, 87, 87);
+}
+.flex li a:hover {
+  color: #ae8331;
+}
+.custom-hr {
+  margin-top: 30px;
+  background-color: gainsboro;
+  border: none;
+  height: 1px;
+}
+.banner-one .word {
+  font-size: 135px;
+  letter-spacing: 2.9px;
+  font-weight: 100;
+  font-family: "Playfair Display", serif;
+  display: none;
+  transform: translateX(-50%) translateY(100%);
+  transition: opacity 0.6s ease-in;
+}
+.banner-one {
+  margin-top: 90px;
+  text-align: center;
+}
+.word.active {
+  display: inline;
+}
+#banner-one {
+  text-align: center;
+}
+.bottom p {
+  margin-top: 50px;
+  margin-left: 440px;
+  border: 1px solid #fafafa;
+  border-radius: 20px;
+  width: 320px;
+  line-height: 35px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+  color: gray;
+  font-size: 18px;
+}
+.bottom-hr {
+  margin-top: 45px;
+  margin-left: 550px;
+  width: 10%;
+  border: none;
+  height: 1px;
+  background-color: #ae8331;
+}
+#banner-two {
+  margin-top: 155px;
+}
+.banner-two .boxes {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  column-gap: 55px;
+}
+.banner-two p {
+  width: 75%;
+  color: #686f7c;
+  padding-top: 25px;
+  line-height: 22px;
+  font-size: 16px;
+  font-family: "Jost", sans-serif;
+}
+.banner-two span {
+  color: black;
+  font-weight: 600;
+}
+.banner-two .box-1 {
+  margin-bottom: 100px;
+}
+.banner-two .box-3 {
+  margin-top: 220px;
+  margin-left: 25px;
+}
+.banner-two .box-3 img {
+  margin-bottom: 85px;
+}
+.banner-two .box-3 p:nth-child(1) {
+  color: #b58d42;
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+}
+.banner-two .box-3 p:nth-child(2) {
+  font-family: "Jost", sans-serif;
+  font-size: 16px;
+}
+.box-3 .text span {
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+.box-3 .text span:hover {
+  color: #b58d42;
+}
+.box-3 .text {
+  color: #686f7c;
+  font-size: 18px;
+  font-weight: 400;
+  font-family: "Jost", sans-serif;
+  text-align: right;
+  margin-bottom: 25px;
+  padding-left: 55px;
+  margin-top: 15px;
+}
+.box-3 .text p {
+  margin-bottom: 15px;
+}
+#banner-three {
+  margin-top: 100px;
+  background-color: #eeeeee;
+  height: 35vh;
+}
+.banner-three {
+  padding-top: 55px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#banner-three p {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 40px;
+  width: 100%;
+  font-family: "Playfair Display", serif;
+  column-gap: 25px;
+  transition: color 0.5s ease-in;
+}
+#banner-three p:hover {
+  color: #ae8331;
+  cursor: pointer;
+}
+#banner-four {
+  margin-top: 150px;
+}
+.banner-four .boxes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.banner-four .left h1 {
+  font-size: 65px;
+  font-family: "Playfair Display", serif;
+  font-weight: 100;
+  letter-spacing: 2.5px;
+}
+.banner-four .left h1:nth-child(2) {
+  margin: 10px 0 0 50px;
+}
+.banner-four .box-right p {
+  width: 40%;
+  margin-left: 550px;
+  font-size: 16px;
+  color: #494b49;
+  font-family: "Jost", sans-serif;
+}
+.boxes-img {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.different {
+  margin-top: 175px;
+}
+.banner-four .button {
+  margin-top: 95px;
+  text-align: center;
+}
+.banner-four .button button {
+  width: 350px;
+  height: 70px;
+  background-color: transparent;
+  color: rgb(58, 57, 57);
+  border: 1px solid #ae8331;
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+  letter-spacing: 2px;
+  transition: color 0.4s ease;
+  transition: background-color 0.3s ease;
+}
+.banner-four .button button:hover,
+.banner-7 button:hover {
+  background-color: #ae8331;
+  color: #fafafa;
+  cursor: pointer;
+}
+#banner-five {
+  margin-top: 190px;
+}
+.banner-five {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.banner-five .box-left {
+  margin-bottom: 175px;
+}
+.banner-five .box-left p {
+  font-size: 17px;
+  color: #494b49;
+  font-family: "Jost", sans-serif;
+  margin-top: 15px;
+}
+.banner-five .box-left :nth-child(3) {
+  width: 65%;
+}
+.banner-five .box-right {
+  margin-bottom: 55px;
+}
+.banner-five .box-right h1 {
+  font-size: 65px;
+  font-family: "Playfair Display", serif;
+  font-weight: 100;
+  letter-spacing: 2.5px;
+}
+.banner-five .box-right img {
+  margin-top: 55px;
+}
+#banner-six {
+  margin-top: 200px;
+}
+.banner-six .text h1 {
+  text-align: center;
+  font-size: 75px;
+  font-family: "Playfair Display", serif;
+  font-weight: 100;
+  letter-spacing: 5.5px;
+}
+.banner-six .boxes {
+  margin-top: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+}
+.banner-six .boxes .box img:nth-child(2) {
+  position: relative;
+  left: 155px;
+  top: -35px;
+}
+.banner-six .box h4 {
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  font-weight: 100;
+  letter-spacing: 2.5px;
+}
+.banner-six .box p {
+  color: #686f7c;
+  font-size: 16px;
+  font-family: "Jost", sans-serif;
+  padding-top: 15px;
+  width: 79%;
+}
+.banner-six .box :nth-child(4) {
+  text-align: center;
+  margin-left: 38px;
+}
+#banner-7 {
+  margin-top: 100px;
+  background-color: #eeeeee;
+  height: 20vh;
+}
+.banner-7 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  padding-top: 35px;
+}
+.banner-7 h1 {
+  font-size: 40px;
+  font-family: "Playfair Display", serif;
+  font-weight: 100;
+  letter-spacing: 2.5px;
+}
+.banner-7 button {
+  width: 230px;
+  height: 55px;
+  background-color: transparent;
+  color: rgb(58, 57, 57);
+  border: 1px solid #ae8331;
+  font-size: 18px;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 2px;
+  font-weight: 300;
+  transition: color 0.4s ease;
+  transition: background-color 0.3s ease;
+}
+#footer {
+  background-color: #fafafa;
+  height: 80vh;
+}
+.footer {
+  padding-top: 150px;
+  display: flex;
+  align-items: center;
+  gap: 185px;
+}
+.footer .thissite h1 {
+  font-size: 18px;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 1.5px;
+  font-weight: 100;
+  color: #494b49;
+  margin-left: -15px;
+}
+.footer .thissite {
+  margin-top: 20px;
+}
+.footer-hr {
+  border: none;
+  height: 1px;
+  background-color: #ae8331;
+  width: 50px;
+  margin-top: 25px;
+}
+.footer .thissite ul {
+  margin-top: 35px;
+}
+.footer .thissite ul li {
+  font-family: "Jost", sans-serif;
+  color: black;
+  letter-spacing: 1px;
+  margin-top: 15px;
+  transition: color 0.4s ease;
+  list-style-type: disc;
+}
+.footer .thissite ul li:hover {
+  color: #ae8331;
+  cursor: pointer;
+}
