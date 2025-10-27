@@ -7,3 +7,8 @@ setInterval(() => {
   words[index].classList.add("active");
 }, 3000);
 
+let barsBtn = document.querySelector(".fa-bars");
+let navBar = document.querySelector("nav");
+barsBtn.addEventListener("click", function () {
+  navBar.classList.toggle("active");
+});

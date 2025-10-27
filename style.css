@@ -419,3 +419,140 @@ body {
   background-color: #ae8331;
   cursor: pointer;
 }
+.head i {
+  display: none;
+}
+@media (max-width: 768px) {
+  .container {
+    padding: 0 5%;
+  }
+  .head i {
+    display: block;
+    margin-top: 20px;
+    cursor: pointer;
+  }
+  .head nav {
+    display: none;
+  }
+  .head nav img {
+    display: none;
+  }
+  .head nav.active {
+    display: block;
+  }
+  .head nav ul {
+    display: block;
+  }
+  .head nav ul li a {
+    line-height: 20px;
+  }
+  #banner-one .bottom {
+    margin-left: -300px;
+  }
+  .banner-two .boxes {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+  .banner-two .box {
+    margin-bottom: -135px;
+  }
+  .banner-two .box-1 img,
+  .box-3 img {
+    margin-left: 175px;
+  }
+  .banner-two .box-1 p {
+    text-align: center;
+    width: 95%;
+  }
+  .banner-two .box-2 img {
+    margin-left: 95px;
+  }
+  .banner-two .box-3 .text {
+    margin-top: -75px;
+    margin-right: 105px;
+  }
+  #banner-three {
+    height: 47vh;
+  }
+  .banner-three {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+  #banner-three p {
+    margin-top: 5px;
+  }
+  .banner-four .boxes .box-right {
+    margin-left: -450px;
+  }
+  .banner-four .boxes,
+  .banner-five .banner-five,
+  .banner-six .boxes {
+    flex-direction: column;
+    text-align: center;
+  }
+  .banner-four .boxes-img {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    margin-left: 170px;
+    padding-top: 25px;
+  }
+  .banner-four .boxes-img .different {
+    margin-top: 25px;
+  }
+  .banner-five {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    margin-left: 80px;
+  }
+  .banner-five .box-left {
+    width: 150%;
+  }
+  .banner-five .box-right {
+    margin-top: -155px;
+  }
+  .banner-five .box-right h1 {
+    text-align: center;
+  }
+  #banner-six {
+    margin-top: -850px;
+  }
+  .banner-six .bottom-hr {
+    margin-left: 285px;
+  }
+  .banner-six .boxes {
+    margin-left: 25px;
+  }
+  .banner-six .box .icon {
+    margin-right: 290px;
+  }
+  #banner-7 {
+    height: 40vh;
+  }
+  .banner-7 {
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    padding-top: 55px;
+  }
+  .banner-7 h1 {
+    width: 150%;
+  }
+  .banner-7 button {
+    margin-left: 170px;
+  }
+  #footer {
+    height: 180vh;
+  }
+  #footer .boxes,
+  .footer {
+    display: inline-block;
+  }
+  .services {
+    margin-top: 35px;
+  }
+  .vertical-line {
+    display: none;
+  }
+}
